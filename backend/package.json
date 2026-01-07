@@ -1,0 +1,29 @@
+{
+  "name": "retail-sales-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Retail Sales Management System",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "seed": "node src/utils/seedData.js"
+  },
+  "keywords": [
+    "retail",
+    "sales",
+    "management"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "express-validator": "^7.0.1",
+    "mongodb": "^7.0.0",
+    "mongoose": "^7.8.8"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}

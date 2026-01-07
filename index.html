@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dino Runner • Pixel Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app-shell">
+        <header class="top-bar">
+            <h1 class="game-title" aria-label="Dino Runner title">Pixel Dino Runner</h1>
+            <button id="muteBtn" class="icon-btn" aria-pressed="false" aria-label="Mute or unmute audio">
+                🔈
+            </button>
+        </header>
+
+        <section class="game-stage" aria-live="polite">
+            <canvas id="gameCanvas" width="800" height="240" role="img" aria-label="Dino runner game canvas"></canvas>
+
+            <div id="menuOverlay" class="overlay overlay--visible" aria-label="Main menu">
+                <div class="overlay-card">
+                    <p class="overlay-title">Chrome Dino Tribute</p>
+                    <p class="overlay-text">Tap Start or press Enter to run.</p>
+                    <button id="startBtn" class="primary-btn" aria-label="Start game">Start</button>
+                </div>
+            </div>
+
+            <div id="gameOverOverlay" class="overlay" aria-label="Game over screen">
+                <div class="overlay-card">
+                    <p class="overlay-title">Game Over</p>
+                    <p class="overlay-text">Press R / Enter or tap Restart.</p>
+                    <button id="restartBtn" class="primary-btn" aria-label="Restart game">Restart</button>
+                </div>
+            </div>
+
+            <div class="scoreboard">
+                <div class="score-row">
+                    <span class="score-label">Score</span>
+                    <span id="scoreValue" class="score-value">00000</span>
+                </div>
+                <div class="score-row">
+                    <span class="score-label">High</span>
+                    <span id="highScoreValue" class="score-value">00000</span>
+                </div>
+            </div>
+
+            <button id="jumpBtn" class="jump-btn" aria-label="Jump button" aria-live="off">
+                Jump
+            </button>
+        </section>
+
+        <footer class="controls-info">
+            <p>
+                Press Space / Arrow ↑ to jump • Enter / R to restart • Esc to pause
+            </p>
+        </footer>
+    </main>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
